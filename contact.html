@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Vestige ID Card Application</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body { font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; color: #333; line-height: 1.6; }
+      .container { max-width: 800px; margin: 0 auto; padding: 2rem; }
+      .header { background: rgba(255,255,255,.95); backdrop-filter: blur(10px); border-radius: 20px; padding: 2rem; margin-bottom: 2rem; box-shadow: 0 20px 40px rgba(0,0,0,.1); text-align: center; }
+      .header h1 { font-size: 2.5rem; font-weight: 700; background: linear-gradient(135deg,#667eea,#764ba2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: .5rem; }
+      .header p { color: #666; font-size: 1.1rem; }
+      .content { background: rgba(255,255,255,.95); backdrop-filter: blur(10px); border-radius: 20px; padding: 2rem; box-shadow: 0 20px 40px rgba(0,0,0,.1); }
+      .section { margin-bottom: 2rem; }
+      .section h2 { font-size: 1.5rem; font-weight: 600; color: #333; margin-bottom: 1rem; padding-bottom: .5rem; border-bottom: 2px solid #667eea; }
+      .section p { margin-bottom: .75rem; color: #666; }
+      .contact-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+      .card { background: rgba(255,255,255,.9); border: 1px solid rgba(0,0,0,.06); border-radius: 12px; padding: 1rem 1.25rem; }
+      a.link { color: #667eea; text-decoration: none; font-weight: 600; }
+      a.link:hover { text-decoration: underline; }
+      .last-updated { text-align: center; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #e5e7eb; color: #999; font-size: .9rem; }
+      .back-button { display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;padding:.75rem 1.5rem;border-radius:10px;text-decoration:none;font-weight:500;transition:all .3s ease;margin-bottom:2rem; }
+      .back-button:hover { transform: translateY(-2px); box-shadow: 0 10px 20px rgba(102,126,234,.3); }
+      @media (min-width: 768px) { .contact-grid { grid-template-columns: 1fr 1fr; } }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <a href="/" class="back-button">← Back to Application</a>
+      <div class="header">
+        <h1>Contact Us</h1>
+        <p>We're here to help with your Vestige ID Card</p>
+      </div>
+      <div class="content">
+        <div class="section">
+          <h2>Support Channels</h2>
+          <div class="contact-grid">
+            <div class="card">
+              <p><strong>Email</strong></p>
+              <p><a class="link" href="mailto:vestigepvcidcard@gmail.com">vestigepvcidcard@gmail.com</a></p>
+              <p>We respond within 24 hours.</p>
+            </div>
+            <div class="card">
+              <p><strong>Phone</strong></p>
+              <p><a class="link" href="tel:79955030807">79955030807</a></p>
+              <p>Mon–Fri, 9:00 AM – 6:00 PM</p>
+            </div>
+            <div class="card">
+              <p><strong>WhatsApp</strong></p>
+              <p><a class="link" href="https://wa.me/79955030807" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+              <p>For order confirmations and quick queries.</p>
+            </div>
+            
+          </div>
+        </div>
+        <div class="section">
+          <h2>Data Requests</h2>
+          <p>To request data deletion or access, email <a class="link" href="mailto:vestigepvcidcard@gmail.com">vestigepvcidcard@gmail.com</a> from your registered email with your order ID.</p>
+        </div>
+        <div class="last-updated">
+          <p>Last updated: September 29, 2025</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

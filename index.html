@@ -1,0 +1,59 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vestige ID Card Application</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+    </style>
+    <script>
+      (function(){
+        const payLink = 'https://rzp.io/rzp/XQtBtGuh';
+        window.__PAY_LINK__ = payLink;
+        // Stub Razorpay to avoid init errors
+        window.Razorpay = function(){
+          return { open: function(){ try{ window.location.href = payLink; }catch(e){} } };
+        };
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-Dp7LsJ1J.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CB_lUDPx.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <footer style="position: fixed; bottom: 0; left: 0; right: 0; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); padding: 1rem; text-align: center; border-top: 1px solid rgba(255, 255, 255, 0.2); z-index: 1000;">
+      <a href="/terms.html" style="color: #667eea; text-decoration: none; font-weight: 500; margin: 0 0.5rem;">Terms & Conditions</a>
+      <a href="/privacy.html" style="color: #667eea; text-decoration: none; font-weight: 500; margin: 0 0.5rem;">Privacy Policy</a>
+      <a href="/contact.html" style="color: #667eea; text-decoration: none; font-weight: 500; margin: 0 0.5rem;">Contact Us</a>
+      <span style="color: #666; font-size: 0.9rem; margin-left: 1rem;">© 2025 Vestige ID Card Application</span>
+    </footer>
+    <script>
+      (function(){
+        const payLink = window.__PAY_LINK__ || 'https://rzp.io/rzp/XQtBtGuh';
+        const shouldRedirectOnError = (msg) => {
+          if (!msg) return false;
+          const t = String(msg).toLowerCase();
+          return t.includes('failed to initialize') || t.includes('payment') || t.includes('razorpay');
+        };
+        window.addEventListener('error', function(ev){
+          if (shouldRedirectOnError(ev.message)) {
+            ev.preventDefault();
+            try { window.location.href = payLink; } catch (_) {}
+          }
+        }, true);
+        window.addEventListener('unhandledrejection', function(ev){
+          const reason = ev && ev.reason ? (ev.reason.message || ev.reason) : '';
+          if (shouldRedirectOnError(reason)) {
+            ev.preventDefault();
+            try { window.location.href = payLink; } catch (_) {}
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
